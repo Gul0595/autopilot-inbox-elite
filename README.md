@@ -26,7 +26,7 @@ Preprocessing Layer
                └──────────────┬──────────────────────┘
                               ↓
               ┌───────────────────────────────┐
-              │ Cross-Modal Reasoning Engine  │ ← YOUR DIFFERENTIATOR ⭐
+              │ Cross-Modal Reasoning Engine  │ ← DIFFERENTIATOR ⭐
               │                               │
               │ ✓ Deadline conflict           │
               │ ✓ Amount mismatch (±1%)       │
@@ -223,21 +223,8 @@ Expected targets on held-out test set:
 | Reasoning precision | Insight precision | > 0.90 |
 | Reasoning recall | Insight recall | > 0.85 |
 
----
-
-## Resume Line
-
 ```
-Built a production multimodal AI agent using LayoutLMv3 (document understanding)
-and fine-tuned DistilBERT (email classification) with a custom Cross-Modal Reasoning
-Engine that reconciles 9 conflict dimensions across email and document signals to
-automate inbox triage, validate invoice data, and generate intelligent actions
-(calendar, tasks, replies) — achieving 94%+ classification accuracy on a
-500-sample synthetic dataset.
-```
-
 ---
-
 ## Tech Stack
 
 | Layer | Technology |
