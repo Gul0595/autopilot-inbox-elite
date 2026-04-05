@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# Data (SENSITIVE)
+data/credentials.json
+data/token.json
+data/calendar_token.json
+data/vector_store/
+data/logs/
+data/processed_emails.json
+
+# Models
+models/
+
+# Cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
